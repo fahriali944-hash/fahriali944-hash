@@ -1,13 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b1a,100:00ff41&height=230&section=header&text=FAHRI&fontSize=72&fontColor=00ff41&animation=twinkling&fontAlignY=36&desc=%5B%20Cyber%20Security%20Enthusiast%20%5D&descAlignY=58&descSize=20&descColor=c9d1d9" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b1a,100:00ff41&height=200&section=header&text=FAHRI&fontSize=72&fontColor=00ff41&animation=twinkling&fontAlignY=36&desc=%5B%20Cyber%20Security%20Enthusiast%20%5D&descAlignY=58&descSize=20&descColor=c9d1d9" alt="header" />
+
+<img src="./merak.svg" width="440" alt="Logo Merak Cyber Security" />
+
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=fahriali944-hash&label=TARGET%20VIEWS&color=00ff41&style=for-the-badge&labelColor=0d1117" alt="views" />
 
 <br/><br/>
 
 <a href="https://github.com/fahriali944-hash">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=00FF41&background=0D111700&center=true&vCenter=true&repeat=true&width=720&height=60&lines=%24+whoami;Fahri+%7C+Cyber+Security+Enthusiast;Belajar+Ethical+Hacking+%26+Pentesting;Secure+the+code.+Protect+the+future.;Stay+curious.+Stay+ethical." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=00FF41&background=0D111700&center=true&vCenter=true&repeat=true&width=760&height=60&lines=%24+whoami;Fahri+%7C+Cyber+Security+Enthusiast;Belajar+Ethical+Hacking+%26+Pentesting;Indah+seperti+merak%2C+kuat+seperti+firewall.;Secure+the+code.+Protect+the+future.;Stay+curious.+Stay+ethical." alt="Typing SVG" />
 </a>
 
 </div>
@@ -22,6 +26,7 @@ root@fahri:~# cat about.txt
   [+] Status    : Pelajar SMK
   [+] Fokus     : Cyber Security, Network Security, Web App Security
   [+] Misi      : Jadi ethical hacker yang bantu bikin sistem lebih aman
+  [+] Mascot    : Merak (cantik, tapi selalu waspada)
   [+] Status    : ONLINE | Learning mode: ON
 
 root@fahri:~# _
